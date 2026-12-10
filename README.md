@@ -1,1 +1,0 @@
-# joseki-statistics.github.io
